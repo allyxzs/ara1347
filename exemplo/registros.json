@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "id": "R1",
+      "title": "Programme, opening night 1957",
+      "year": 1957,
+      "format": "paper",
+      "condition": 48,
+      "copies": 1,
+      "digitized": false,
+      "metadataFields": 7
+    },
+    {
+      "id": "R2",
+      "title": "Rehearsal tape, reel 3",
+      "year": 1974,
+      "format": "tape",
+      "condition": 35,
+      "copies": 0,
+      "digitized": false,
+      "metadataFields": 4
+    },
+    {
+      "id": "R3",
+      "title": "Cast photograph, silver print",
+      "year": 1963,
+      "format": "photo",
+      "condition": 72,
+      "copies": 2,
+      "digitized": true,
+      "metadataFields": 10
+    },
+    {
+      "id": "R4",
+      "title": "Costume sketch, ink",
+      "year": 1981,
+      "format": "paper",
+      "condition": 88,
+      "copies": 3,
+      "digitized": true,
+      "metadataFields": 12
+    }
+  ]
+}
