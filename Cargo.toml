@@ -1,0 +1,18 @@
+[package]
+name = "ara1347"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1347 Theatre Archive - local preservation risk for theatre records, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1347"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1347"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
